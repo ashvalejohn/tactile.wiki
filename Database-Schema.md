@@ -25,6 +25,7 @@
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_id        | integer       | not null, foreign key    |
+| map             | POJO          | not null, indexed        | <-- Pojo of objects and their corresponding items
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 - has_many items
@@ -34,7 +35,7 @@
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| image_map _id   | integer       | not null, foreign key    |
+| image_map_id    | integer       | not null, foreign key    |
 | item_type       | string        | not null, indexed        |
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
