@@ -11,22 +11,22 @@
 * `GET` `/` `StaticPagesController#root`
 
 ## API Endpoints
-`### users`
+### `users`
 * `POST` `/api/users` - sign up
 
-`### session`
+### `session`
 * `POST` `/api/session` - login
 * `DELETE` `/api/session` - logout
 
-`### search`
+### `search`
 * `GET` `/api/images` - return all image ids
 * `GET` `/api/images?="search-term"` - return relevant image ids
 
-`### item`
+### `item`
 * `GET` `/api/items/:id` - return item information
 * `POST` `/api/items/:id` - add item to cart <-- where should this route live?
 
-`### cart`
+### `cart`
 * `GET` `/api/cart` - return all items in cart
 * `POST` `/api/cart` - add item to cart <-- where should this route live?
 * `UPDATE` `/api/cart - update item in cart
