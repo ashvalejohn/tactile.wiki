@@ -1,8 +1,8 @@
 # Sample State
 
 * Current User Info
-* Outfit Images
-  * Image map
+* Image
+  * ImageMap
   * Outfit items
 * Cart
   * Items
