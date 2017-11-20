@@ -1,7 +1,4 @@
 Welcome to the catalog-app wiki!
-
-[Live on Heroku](lol not yet)
-
 - [MVP List](https://github.com/ashvalejohn/catalog-app/wiki/MVP-List)
 - [Wireframes](https://github.com/ashvalejohn/catalog-app/wiki/Wireframes)
 - [Component Hierarchy](https://github.com/ashvalejohn/catalog-app/wiki/Component-Hierarchy)
