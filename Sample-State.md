@@ -64,3 +64,34 @@
             }
         }
     }`
+
+## Cart
+ `{
+         entities:{
+            cart: {
+               items: {
+                  1: {
+                      item_id: 2,
+                      size: "S"
+                  }
+                  2: {
+                      item_id: 4,
+                      size: "M"
+                  }
+               }
+             }
+          },
+         ui: {
+            loading: false
+         },
+         errors: {
+            login: ["Incorrect username or password"],
+            itemDetail: ["Please select a size"]
+         },
+         session: {
+            currentUser : {
+                id: 12,
+                username: "ashvalejohn"
+            }
+        }
+    }`
