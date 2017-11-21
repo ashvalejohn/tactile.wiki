@@ -37,6 +37,8 @@
 | id              | integer       | not null, primary key    |
 | image_map_id    | integer       | not null, foreign key    |
 | item_type       | string        | not null, indexed        |
+| description     | string        | not null        |
+| price     | float        | not null        |
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 - belongs_to image_map
