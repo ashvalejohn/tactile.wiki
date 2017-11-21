@@ -39,6 +39,7 @@
 | item_type       | string        | not null, indexed        |
 | description     | string        | not null        |
 | price     | float        | not null        |
+| detail_img_url     | string        | not null        |
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 - belongs_to image_map
