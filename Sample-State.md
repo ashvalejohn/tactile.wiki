@@ -66,7 +66,7 @@
     }`
 
 ## Cart
- `{
+     `{
          entities:{
             cart: {
                items: {
