@@ -24,10 +24,9 @@
 
 ### `item`
 * `GET` `/api/items/:id` - return item information
-* `POST` `/api/items/:id` - add item to cart <-- where should this route live?
+* `POST` `/api/items/:id/cart` - add item to cart
+* `DELETE` `/api/items/:id/cart` - remove item from cart
 
 ### `cart`
 * `GET` `/api/cart` - return all items in cart
-* `POST` `/api/cart` - add item to cart <-- where should this route live?
-* `UPDATE` `/api/cart - update item in cart
-* `DELETE` `/api/cart` - remove item from cart
+* `UPDATE` `/api/items/:id/cart - update item in cart
