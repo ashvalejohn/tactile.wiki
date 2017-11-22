@@ -10,20 +10,11 @@
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 
-## Image
-| Column Name     | Data Type     | Details                  |
-| --------------- |:-------------:| ------------------------:|
-| id              | integer       | not null, primary key    |
-| url             | string        | not null                 |
-| created_at      | datetime	  | not null                 |
-| updated_at      | datetime	  | not null                 |
-- has_many image_maps
-
 ## Image Map
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| image_id        | integer       | not null, foreign key    |
+| image_url       | string        | not null    |
 | map             | POJO          | not null, indexed        | <-- Pojo of objects and their corresponding items
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
