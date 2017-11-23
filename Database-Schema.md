@@ -14,25 +14,24 @@
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| image_url       | string        | not null    |
+| image_url       | string        | not null                 |
 | map             | POJO          | not null, indexed        | <-- Pojo of objects and their corresponding items
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 - has_many items
-- belongs_to image
 
 ## Items
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| image_id    | integer       | not null, foreign key    |
+| image_id        | integer       | not null, foreign key    |
 | item_type       | string        | not null, indexed        |
 | description     | string        | not null                 |
 | price           | float         | not null                 |
 | detail_image_url| string        | not null                 |
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
-- belongs_to image_map
+- belongs_to image
 
 ## Cart
 | Column Name     | Data Type     | Details                        |
