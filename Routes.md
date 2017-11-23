@@ -11,7 +11,7 @@
 * `GET` `/` `StaticPagesController#root`
 
 ## API Endpoints
-### `images
+### `images`
 * `GET` `/api/images` - photo roll
 
 ### `users`
