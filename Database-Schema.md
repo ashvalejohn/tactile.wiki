@@ -25,7 +25,7 @@
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| image_map_id    | integer       | not null, foreign key    |
+| image_id    | integer       | not null, foreign key    |
 | item_type       | string        | not null, indexed        |
 | description     | string        | not null                 |
 | price           | float         | not null                 |
