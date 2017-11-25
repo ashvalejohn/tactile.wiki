@@ -15,9 +15,11 @@
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_url       | string        | not null                 |
-| image_map       | jsonb         | not null, indexed        | <-- {[item_id] : ["coords", "coords"]}
+| image_map       | jsonb         | not null, indexed        | 
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
+
+image_map contains an object with item_id as key, and array of coordinates as value
 
 ## Items
 | Column Name     | Data Type     | Details                  |
