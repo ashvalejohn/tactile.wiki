@@ -15,10 +15,9 @@
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_url       | string        | not null                 |
-| image_map       | jsonb         | not null, indexed        | <-- objects and their corresponding items
+| image_map       | jsonb         | not null, indexed        | <-- {[item_id] : ["coords", "coords"]}
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
-- has_many items
 
 ## Items
 | Column Name     | Data Type     | Details                  |
@@ -31,7 +30,6 @@
 | detail_image_url| string        | not null                 |
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
-- belongs_to image
 
 ## Cart
 | Column Name     | Data Type     | Details                        |
