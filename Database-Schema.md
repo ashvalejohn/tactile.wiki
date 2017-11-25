@@ -15,7 +15,7 @@
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_url       | string        | not null                 |
-| map             | POJO          | not null, indexed        | <-- Pojo of objects and their corresponding items
+| image_map       | jsonb         | not null, indexed        | <-- objects and their corresponding items
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 - has_many items
