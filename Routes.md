@@ -3,7 +3,7 @@
 * `/ ` - photo roll
 * `/demo` - landing page, includes demo text
 * `/cart/:user_id`
-* `/detail/:item_id`
+* `/items/:item_id`
 * `/login`
 * `/signup`
 
