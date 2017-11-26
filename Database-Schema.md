@@ -19,17 +19,23 @@
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 
-image_map contains an object with item_id as key, and array of coordinates as value
+## Image Map
+| Column Name     | Data Type     | Details                  |
+| --------------- |:-------------:| ------------------------:|
+| id              | integer       | not null, primary key    |
+| item_id         | integer       | not null, foreign key    |
+| image_id        | integer       | not null, foreign key    |
+| coords          | array         | not null                 |
 
 ## Items
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_id        | integer       | not null, foreign key    |
+| detail_image_url| string        | not null                 |
 | item_type       | string        | not null, indexed        |
 | description     | string        | not null                 |
 | price           | float         | not null                 |
-| detail_image_url| string        | not null                 |
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 
