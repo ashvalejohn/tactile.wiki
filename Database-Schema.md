@@ -18,6 +18,7 @@
 | image_maps      | []integer     | not null, indexed        | 
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
+
 `image_maps` is an array of image_map_ids
 
 
