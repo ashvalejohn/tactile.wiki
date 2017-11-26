@@ -15,7 +15,7 @@
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_url       | string        | not null                 |
-| image_map       | jsonb         | not null, indexed        | 
+| image_maps      | []integer     | not null, indexed        | <-- array of image_map_ids
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 
@@ -31,9 +31,7 @@
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| image_id        | integer       | not null, foreign key    |
 | detail_image_url| string        | not null                 |
-| item_type       | string        | not null, indexed        |
 | description     | string        | not null                 |
 | price           | float         | not null                 |
 | created_at      | datetime	  | not null                 |
