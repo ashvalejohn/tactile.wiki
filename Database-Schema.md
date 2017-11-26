@@ -34,7 +34,7 @@
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| detail_image_url| string        | not null                 |
+| item_image_url  | string        | not null                 |
 | description     | string        | not null                 |
 | price           | float         | not null                 |
 | created_at      | datetime	  | not null                 |
