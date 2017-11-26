@@ -15,9 +15,11 @@
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
 | image_url       | string        | not null                 |
-| image_maps      | []integer     | not null, indexed        | <-- array of image_map_ids
+| image_maps      | []integer     | not null, indexed        | 
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
+`image_maps` is an array of image_map_ids
+
 
 ## Image Map
 | Column Name     | Data Type     | Details                  |
@@ -25,7 +27,7 @@
 | id              | integer       | not null, primary key    |
 | item_id         | integer       | not null, foreign key    |
 | image_id        | integer       | not null, foreign key    |
-| coords          | array         | not null                 |
+| coords          | []string      | not null                 |
 
 ## Items
 | Column Name     | Data Type     | Details                  |
