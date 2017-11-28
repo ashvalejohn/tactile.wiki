@@ -10,7 +10,7 @@
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 
-## Image
+## Images
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
@@ -19,7 +19,7 @@
 | updated_at      | datetime	  | not null                 |
 
 
-## Image Map
+## Image Maps
 | Column Name     | Data Type     | Details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
@@ -38,7 +38,7 @@
 | created_at      | datetime	  | not null                 |
 | updated_at      | datetime	  | not null                 |
 
-## Cart
+## Cart Items
 | Column Name     | Data Type     | Details                        |
 | --------------- |:-------------:| ------------------------------:|
 | id              | integer       | not null, primary key          |
